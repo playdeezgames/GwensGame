@@ -34,5 +34,5 @@ python3 tools/make_cover.py   # assets/cover.png, 630 by 500
 - **Never `git push`, never run `./shippit.sh --push` or `butler push`** unless the author says so ("push" means git push; "ship" means itch.io). One itch.io release a day, booked through Coxswain.
 - Do not "fix" the metaphor's design or voice ("yer", "snax", the terse win and death lines). Read `QUIRKS.md` before changing anything odd; log any new fix there.
 - Keep the DINOBYTE credit (title screen, footer, itch page, `NOTICE-dinobyte.txt`).
-- Feedback: the footer's "Send feedback" link stays hidden until `LL_KEY` in `odin/web/index.html` is set; this game has no LootLocker game yet, and creating one is the author's call.
+- Feedback: the footer's "Send feedback" link uses LootLocker game 109213 (made December 1, 2026 at the author's word; Guest Login, CORS Pages, itch and http://localhost:8000, categories Suggestion, Bug, Other). `LL_DOMAIN` and `LL_KEY` are in `odin/web/index.html`.
 - The page footer keeps the back links (itch.io, more games).
