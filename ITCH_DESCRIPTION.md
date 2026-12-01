@@ -4,7 +4,7 @@ Page: https://thegrumpygamedev.itch.io/gwens-peregrination
 Jam: DOS Games June 2023 Jam (the live page says "Submission to DOS Games June 2023 Jam").
 Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.png` (630 by 500, made by `tools/make_cover.py`). Screenshots: `assets/screenshots/` in order (made by `tools/make_shots.sh`).
 
-**Draft, November 23, 2026, for the Odin/wasm port. Ship date: December 2, 2026 (Coxswain booking 39).** The Pages site below is live since November 23, 2026.
+**Draft, November 23, 2026, for the Odin/wasm port; approved by the user December 1, 2026 ("Approve both drafts"). Ship date: December 2, 2026 (Coxswain booking 39).** The Pages site below is live since November 23, 2026.
 
 **Already on the live page (November 23, 2026, through Claude in Chrome at the user's word):** pricing **No payments** (the user: "there is no price for this game"); the description replaced by the bold Latest version line and the AI-agent line (the old Steam and dollar-donation note removed, since it no longer applied); the external link "Latest version (GitHub Pages)" (type Other). The old windows, linux and mac downloads are still up; they come off on the ship date.
 

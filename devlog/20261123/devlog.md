@@ -1,6 +1,6 @@
 # Gwen's Peregrination: now in yer browser
 
-*Draft for the ship day (not posted). Category: General update. If an agent posts it, keep the last line.*
+*Draft for the ship day (not posted); approved by the user December 1, 2026 ("Approve both drafts"). Category: General update. If an agent posts it, keep the last line.*
 
 Gwen's Peregrination, the first Gwen metaphor (DOS Games June 2023 Jam), now plays in the browser. The Windows, Linux and Mac downloads are retired; this is the same walk of 2,000 miles, rebuilt in Odin and WebAssembly.
 
