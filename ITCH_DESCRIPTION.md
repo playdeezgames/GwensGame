@@ -6,7 +6,9 @@ Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.p
 
 **Draft, November 23, 2026, for the Odin/wasm port; approved by the user December 1, 2026 ("Approve both drafts"). Ship date: December 2, 2026 (Coxswain booking 39).** The Pages site below is live since November 23, 2026.
 
-**Already on the live page (November 23, 2026, through Claude in Chrome at the user's word):** pricing **No payments** (the user: "there is no price for this game"); the description replaced by the bold Latest version line and the AI-agent line (the old Steam and dollar-donation note removed, since it no longer applied); the external link "Latest version (GitHub Pages)" (type Other). The old windows, linux and mac downloads are still up; they come off on the ship date.
+**Already on the live page (November 23, 2026, through Claude in Chrome at the user's word):** pricing **No payments** (the user: "there is no price for this game"); the description replaced by the bold Latest version line and the AI-agent line (the old Steam and dollar-donation note removed, since it no longer applied); the external link "Latest version (GitHub Pages)" (type Other). The old windows, linux and mac downloads were deleted on the ship date.
+
+**Shipped December 2, 2026** (html channel build 2570542): the page text below, short description, tags, cover, screenshots 01 to 04, kind HTML, fullscreen embed and AI disclosure (Code, plus Graphics for the old painted theme banner) were put on the page through Chrome that day. The devlog is not posted yet.
 
 ## Short description (the one-line field)
 
