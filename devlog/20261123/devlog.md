@@ -1,6 +1,6 @@
 # Gwen's Peregrination: now in yer browser
 
-*Draft for the ship day (not posted); approved by the user December 1, 2026 ("Approve both drafts"). Category: General update. If an agent posts it, keep the last line.*
+*Posted December 2, 2026 (https://thegrumpygamedev.itch.io/gwens-peregrination/devlog/1824961/gwens-peregrination-now-in-yer-browser); approved by the user December 1, 2026 ("Approve both drafts"). Category: General update. If an agent posts it, keep the last line.*
 
 Gwen's Peregrination, the first Gwen metaphor (DOS Games June 2023 Jam), now plays in the browser. The Windows, Linux and Mac downloads are retired; this is the same walk of 2,000 miles, rebuilt in Odin and WebAssembly.
 

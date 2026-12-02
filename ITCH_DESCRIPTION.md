@@ -8,7 +8,7 @@ Pasted in by hand; nothing here is published by the repo. Cover: `assets/cover.p
 
 **Already on the live page (November 23, 2026, through Claude in Chrome at the user's word):** pricing **No payments** (the user: "there is no price for this game"); the description replaced by the bold Latest version line and the AI-agent line (the old Steam and dollar-donation note removed, since it no longer applied); the external link "Latest version (GitHub Pages)" (type Other). The old windows, linux and mac downloads were deleted on the ship date.
 
-**Shipped December 2, 2026** (html channel build 2570542): the page text below, short description, tags, cover, screenshots 01 to 04, kind HTML, fullscreen embed and AI disclosure (Code, plus Graphics for the old painted theme banner) were put on the page through Chrome that day. The devlog is not posted yet.
+**Shipped December 2, 2026** (html channel build 2570542): the page text below, short description, tags, cover, screenshots 01 to 04, kind HTML, fullscreen embed and AI disclosure (Code, plus Graphics for the old painted theme banner) were put on the page through Chrome that day. The devlog was posted the same day: https://thegrumpygamedev.itch.io/gwens-peregrination/devlog/1824961/gwens-peregrination-now-in-yer-browser
 
 ## Short description (the one-line field)
 
